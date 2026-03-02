@@ -1,0 +1,162 @@
+*{
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: black;
+}
+
+/* Navigation Bar */
+header{
+width: 100%;
+height: 100px;
+background-color: black;
+display: flex;
+align-items: center;
+justify-content: space-around;
+}
+.title{
+margin-left: 3rem;
+font-size: 2rem;
+font-weight: bolder;
+position: relative;
+bottom: 3px;
+}
+.title span{
+    font-weight: 900;
+    font-size:2.5rem ;
+    position: relative;
+    top: 3px;
+    color: #D8462E;
+}
+
+header a{
+    color: white;
+}
+a.nav{
+ font-size: 1.2rem;   
+ font-weight: bolder;
+}
+header a.nav:hover{
+    
+    cursor: pointer;
+    color: #D8462E;
+    text-decoration: underline;
+    transition: 0.1s;
+}
+nav a{
+    margin-right: 5rem;
+    font-size: 1.2rem;
+}
+@media screen and (max-width: 1000px){
+    nav a{
+        margin-right: 2rem;
+    }
+    main div .muhammad{
+        display: none;
+    }
+}
+@media screen and (max-width: 700px){
+   header
+   {
+    display: flex;
+    flex-direction: column;
+    
+   }
+   .title
+   {
+    margin-left: 0;
+   }
+   nav a{
+    /* margin-right: 5rem; */
+    
+}
+}
+
+/* Main */
+main{
+    width: 100%;
+    height: 400px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+@media screen and (max-width : 700px){
+    main
+    {
+        display: flex;
+        flex-direction: column;
+    }
+}
+.image img{
+    margin-left: 5rem;
+    height: 400px;
+    width: 300px;
+    border-radius: 50%;
+}
+@media screen and (max-width : 700px )
+{
+    .image img
+    {
+        margin-left: 0rem;
+    }
+}
+.info {
+    color: white;
+    margin-right: 4em;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: center;
+}
+
+.info span{
+    color: #D8462E;
+}
+@media screen and (max-width : 1200px )
+{
+    .info{
+        margin-left: 1.5rem;
+    }
+}
+
+@media screen and (max-width : 700px )
+{
+    .info{
+        margin-left: 5rem;
+        margin-right: 5rem;
+    }
+  
+}
+
+.icons i{
+    margin-top: 10px;
+    border: 1px solid #D8462E;
+    border-radius: 50%;
+    padding: 0.4em;
+    color: #D8462E;
+}
+.icons i:hover{
+    color: black;
+    background-color: #D8462E;
+    transform: scale(1.2);
+    transition: 0.2s;
+}
+.button button{
+    margin-top: 10px;
+    color: #D8462E;
+    border: 1px solid #D8462E;
+    border-radius: 20px;
+    width: 100px;
+    height: 40px;
+}
+.button button:hover{
+    color: black;
+    background-color: #D8462E;
+    
+    transition: 0.2s;
+
+}
+
+    
